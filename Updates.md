@@ -1,0 +1,4 @@
+# Fall 2016
+## Week 3 Updates
+* [Garrett's Update](https://github.com/kannabanana/capstone/wiki/Garrett-Update-10-13-16)  
+* [Kanna's Update](https://github.com/kannabanana/capstone/wiki/Project-Proposal-10-12-2016)
