@@ -6,3 +6,4 @@
 
 ## Week 4 Updates
 * [Garrett's Update](https://github.com/kannabanana/capstone/wiki/Garrett-Update-10-21-2016)
+* [James's Update](https://github.com/kannabanana/capstone/wiki/James-update-10.21.16)
