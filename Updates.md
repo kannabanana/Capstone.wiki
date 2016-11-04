@@ -15,4 +15,4 @@
 * [Kanna's Update](https://github.com/kannabanana/capstone/wiki/Kanna-Weekly-Update-10-28-2016)
 
 ##Week 6 Updates
-*[Kanna's Updates](https://github.com/kannabanana/capstone/wiki/Kanna's-Update-11-4-2016)
+* [Kanna's Updates](https://github.com/kannabanana/capstone/wiki/Kanna's-Update-11-4-2016)
