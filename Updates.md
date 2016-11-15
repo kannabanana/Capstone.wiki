@@ -20,3 +20,4 @@
 
 ##Week 7 Updates
 * [Kanna's Updates](https://github.com/kannabanana/capstone/wiki/Kanna-Weekly-Update-11-11-2016)
+* [Garrett's Update](https://github.com/kannabanana/capstone/wiki/Garrett-Update-11-11-16)
