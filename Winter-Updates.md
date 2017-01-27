@@ -11,4 +11,4 @@
 
 
 ##Week 3
-[Kanna's Update] (https://github.com/kannabanana/capstone/wiki/Kanna-Weekly-Update-1-27-2017)  
+[Kanna's Update] (https://github.com/kannabanana/capstone/wiki/Kanna's-Update-1-27-2017)  
