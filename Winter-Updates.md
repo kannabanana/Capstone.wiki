@@ -14,3 +14,6 @@
 ##Week 3
 [Kanna's Update] (https://github.com/kannabanana/capstone/wiki/Kanna's-Update-1-27-2017)  
 [Garrett's Update] (https://github.com/kannabanana/capstone/wiki/Garrett-Update-1-29-2017)
+
+##Week 4
+[Kanna's Update]
