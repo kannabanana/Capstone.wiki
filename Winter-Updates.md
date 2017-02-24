@@ -29,3 +29,6 @@
 ##Week 6
 [Kanna's Update] (https://github.com/kannabanana/capstone/wiki/Kanna's-Update-2-17-2017)   
 [James's Update] (https://github.com/kannabanana/capstone/wiki/James-Update-2.17.17)
+
+##Week 7
+[Kanna's Update] 
