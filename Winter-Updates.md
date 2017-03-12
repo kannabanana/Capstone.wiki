@@ -28,13 +28,17 @@
 
 ##Week 6
 [Kanna's Update] (https://github.com/kannabanana/capstone/wiki/Kanna's-Update-2-17-2017)   
+[Garrett's Update](https://github.com/kannabanana/capstone/wiki/Garrett-Update-2-20-2017)   
 [James's Update] (https://github.com/kannabanana/capstone/wiki/James-Update-2.17.17)
 
 ##Week 7
 [Kanna's Update] (https://github.com/kannabanana/capstone/wiki/Kanna-Weekly-Update-2-24-2017)
+[Garrett's Update] (https://github.com/kannabanana/capstone/wiki/Garrett-Update-2-27-2017)
 
 ##Week 8
 [Kanna's Update] (https://github.com/kannabanana/capstone/wiki/Kanna-Weekly-Update-3-5-2017)
+[Garrett's Update] (https://github.com/kannabanana/capstone/wiki/Garrett-Update-3-6-2017)   
 
 ##Week 9
 [Kanna's Update] (https://github.com/kannabanana/capstone/wiki/Kanna-Weekly-Update-3-12-2017)
+[Garrett's Update] (https://github.com/kannabanana/capstone/wiki/Garrett-Update-3-13-2017)   
