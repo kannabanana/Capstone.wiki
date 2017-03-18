@@ -4,8 +4,10 @@ We are working towards our beta release. Our beta release needs security, clock 
 
 
 Progress since last week:
+
 I have finished my individual progress report and have worked on implementing parts of the features.
 
 
 Any problems:
+
 Making sure we meet our deadlines.
