@@ -26,15 +26,15 @@
 
 
 ##Week 8 Updates
-* [Kanna's Updates] (https://github.com/kannabanana/capstone/wiki/Kanna-Weekly-Update-11-18-2016)
-* [Garrett's Update] (https://github.com/kannabanana/capstone/wiki/Garrett-Update-11-18-2016)
-* [James's Update](https://github.com/kannabanana/capstone/wiki/James-Update-11.18.16)
+* [Kanna's Updates] (https://github.com/kannabanana/capstone/wiki/Kanna-Weekly-Update-11-18-2016)  
+* [Garrett's Update] (https://github.com/kannabanana/capstone/wiki/Garrett-Update-11-18-2016)  
+* [James's Update](https://github.com/kannabanana/capstone/wiki/James-Update-11.18.16)  
 
 
 ##Week 9 Updates
 * [Kanna's Updates] (https://github.com/kannabanana/capstone/wiki/Kanna-Weekly-Update-11-25-2016)
 * [Garrett's Update] (https://github.com/kannabanana/capstone/wiki/Garrett-Update-11-25-2016)
-* [James's Update](https://github.com/kannabanana/capstone/wiki/James-update-11.25.2016)
+* [James's Update](https://github.com/kannabanana/capstone/wiki/James-update-11.25.2016)  
 
 
 ##Week 10 Updates
