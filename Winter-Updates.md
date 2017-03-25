@@ -48,3 +48,4 @@
 
 ## Week 10
 * [Kanna's Update](https://github.com/kannabanana/capstone/wiki/Kanna-Weekly-Update-3-17-2017) 
+* [Garrett's Update](https://github.com/kannabanana/capstone/wiki/Garrett-Update-3-19-2017)
