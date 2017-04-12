@@ -1,3 +1,3 @@
-# Winter 2017
+# Spring 2017
 
 ## Week 1
