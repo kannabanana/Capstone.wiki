@@ -1,8 +1,9 @@
 # Spring 2017
 
 ## Week 1
-* [James's Update](https://github.com/kannabanana/capstone/wiki/James-Update-4/11/17)
+* [James's Update](https://github.com/kannabanana/capstone/wiki/James-Update-4-11-17)
 * [Garrett's Update](https://github.com/kannabanana/capstone/wiki/Garrett-Update-4-7-2017)  
 
 ## Week 2  
 * [Garrett's Update](https://github.com/kannabanana/capstone/wiki/Garrett-Update-4-14-2017)
+* [James's Update](https://github.com/kannabanana/capstone/wiki/James-Update-4-14-17)
