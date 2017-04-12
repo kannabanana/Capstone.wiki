@@ -8,4 +8,5 @@ Progress since last week:
 We have been in contact with the clients regarding what deliverables they should expect from us this Spring. We have also met with our TA after our first class to lay out a plan for this term. 
 
 Any problems:
+
 Nope! Although we did talk to Dr. Winters to clarify the grading scheme of last term. 
