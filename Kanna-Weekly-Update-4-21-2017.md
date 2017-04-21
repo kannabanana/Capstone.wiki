@@ -7,4 +7,5 @@ Progress since last week:
 We have finished most of our coding and working towards stress testing and fixing small bugs. We met with our TA and have scheduled a meeting with our clients to demo the product for next Tuesday. They gave us feedback on our poster which we will implement for the final draft. 
 
 Any problems:
+
 No explicit problems, but we need to make sure we can meet the deadline for finishing everything.
