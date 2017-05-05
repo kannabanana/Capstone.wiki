@@ -22,4 +22,4 @@
 * [James's Update](https://github.com/kannabanana/capstone/wiki/James-Update-4-28-17)
 
 ## Week 5
-* [Kanna's Update](https://github.com/kannabanana/capstone/wiki/Kanna-Weekly-Update-4-28-2017)
+* [Kanna's Update](https://github.com/kannabanana/Capstone/wiki/5-5-2017)
