@@ -28,4 +28,4 @@
 
 ## Week 6
 * [Garrett's Update](https://github.com/kannabanana/Capstone/wiki/Garrett-Update-5-12-2017)
-* [Kanna's Update](https://github.com/kannabanana/Capstone/wiki/5-5-2017)
+* [Kanna's Update](https://github.com/kannabanana/Capstone/wiki/Kanna's-Update-5-14-2017)
