@@ -33,4 +33,4 @@
 
 ## Week 7  
 * [Garrett's Update](https://github.com/kannabanana/Capstone/wiki/Garrett-Update-5-19-2017)
-* [Kanna's Update](https://github.com/kannabanana/Capstone/wiki/Garrett-Update-5-19-2017)
+* [Kanna's Update](https://github.com/kannabanana/Capstone/wiki/Kanna-Weekly-Update-5-19-2017)
