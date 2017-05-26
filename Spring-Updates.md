@@ -36,4 +36,4 @@
 * [Kanna's Update](https://github.com/kannabanana/Capstone/wiki/Kanna-Weekly-Update-5-19-2017)
 
 ## Week 8
-* [Kanna's Update](https://github.com/kannabanana/Capstone/wiki/Kanna-Weekly-Update-5-19-2017)
+* [Kanna's Update](https://github.com/kannabanana/Capstone/wiki/Kanna's-Weekly-Update-5-26-2017)
