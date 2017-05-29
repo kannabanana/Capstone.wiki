@@ -1,8 +1,16 @@
-If you were to redo the project from Fall term, what would you tell yourself?
-What's the biggest skill you've learned?
-What skills do you see yourself using in the future?
-What did you like about the project, and what did you not?
-What did you learn from your teammates?
-If you were the client for this project, would you be satisfied with the work done?
-If your project were to be continued next year, what do you think needs to be working on?
-Speak a little about your expo experience.
+### If you were to redo the project from Fall term, what would you tell yourself?
+I think what we struggled most this year was trying to get a better understanding of what the client wanted and how their system worked. It seemed like whenever we met with our client, we would get new information about the site that would've been nice to know before getting started. 
+### What's the biggest skill you've learned?
+Communication, by far. The majority of this term was communication. Whether it be with the client, group members, TA, etc., having a steady flow of communication to make sure everyone is on the same page was vital. 
+### What skills do you see yourself using in the future?
+I extremely enjoy web development and using java script. When starting this project, I knew very little about java script. Now towards the end, I feel much more confident in my web development skills. Along with what was mentioned above about communication, I think patience was a strong skill to have as well. 
+### What did you like about the project, and what did you not?
+As mentioned above, I enjoy web development. Considering our capstone project was all web development based, I thought the whole creation from the ground up was pretty fun. The one thing I did not like was having to do weekly updates. There were a few weeks where nothing had changed because we were waiting on the clients response. I think having a bi-weekly update would be more realistic. Having a weekly update felt more like a chore and as result, I felt as if I just needed to get them done. If it was bi-weekly, more could've been done so there would've been more content to talk about. 
+### What did you learn from your teammates?
+In past group assignments, I have been stuck with either a group who didn't pull their weight or was just awful at communication. This group however, was the exact opposite. Everyone was making sure deadlines were met and we were all on the same page. With that being said, I learned that I could actually trust my group to get their parts done and not worry so much. 
+### If you were the client for this project, would you be satisfied with the work done?
+I think given the information and resources we were given, the product itself is very clean. There are still a few things we would like to clean up. This is definitely a strong foundation for the EEC and should be easy to add on to for future developers. 
+### If your project were to be continued next year, what do you think needs to be working on?
+I think the mobile platform could use a little more work, as well as getting the bugs worked out of a few sections. 
+### Speak a little about your expo experience.
+Expo itself was fun, but exhausting. I don't know whether it was being up all morning and then standing for hours in a hot room, but by the end of the day I was extremely tired. I talked to quite a few people about what our project was. There were a few people who actually wanted to talk web development, but for the most part people would leave after trying at the webpage. 
